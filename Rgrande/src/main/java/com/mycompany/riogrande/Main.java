@@ -15,9 +15,9 @@ public class Main {
             PRUEBA MAESTRO
         ---------------------
          */
-        Maestro profePoo = new Maestro(1, "Yosafat Jetsemani", "Samano", "yosamano@uveg.edu.mx");
-        profePoo.imprimirEncabezado();
-        profePoo.imprimirPerfil();
+        Maestro profeAgil = new Maestro(1, "Jose Manuel", "Noriega Barrera", "Profe@uveg.edu.mx");
+        profeAgil.imprimirEncabezado();
+        profeAgil.imprimirPerfil();
         
         
 
